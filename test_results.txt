@@ -1,0 +1,185 @@
+=== Browser Extensions Permission Analysis ===
+Total Extensions: 45
+
+=== First 5 Extensions ===
+   id  ...                                              notes
+0   1  ...  No "no data collection" statement in the recor...
+1   2  ...                                                NaN
+2   3  ...                                                NaN
+3   4  ...                                                NaN
+4   5  ...                                                NaN
+
+[5 rows x 34 columns]
+
+=== Dataset Columns ===
+['id', 'original_numbers', 'name', 'publisher', 'category', 'permissions', 'permission_count', 'broad_access', 'history_access', 'manage_extensions', 'privacy_settings', 'notifications', 'new_tab_override', 'native_messaging', 'downloads', 'location', 'screen_capture', 'clipboard', 'declares_no_collection', 'not_sold', 'not_unrelated_use', 'not_credit_use', 'store_url', 'website_page_title', 'last_updated', 'users_count', 'ownership_change', 'justified', 'justification_reason', 'firefox_available', 'firefox_url', 'date_collected', 'needs_review', 'notes']
+
+=== Missing Values ===
+id                         0
+original_numbers           0
+name                       0
+publisher                  0
+category                   0
+permissions                0
+permission_count           0
+broad_access               0
+history_access             0
+manage_extensions          0
+privacy_settings           0
+notifications              0
+new_tab_override           0
+native_messaging           0
+downloads                  0
+location                   0
+screen_capture             0
+clipboard                  0
+declares_no_collection     0
+not_sold                   0
+not_unrelated_use          0
+not_credit_use             0
+store_url                  0
+website_page_title         2
+last_updated               0
+users_count                0
+ownership_change           0
+justified                  0
+justification_reason       0
+firefox_available          0
+firefox_url                0
+date_collected             0
+needs_review               0
+notes                     29
+dtype: int64
+
+=== Extensions by Category ===
+category
+Productivity                5
+Security & Privacy          5
+Screenshot / Web Clipper    4
+Customization & New Tab     4
+Site Blocker / Focus        4
+Password Manager            4
+Ad Blocker                  4
+Media & Entertainment       4
+VPN                         3
+Utility                     2
+AI Helper                   2
+Translator / Language       2
+Coupon Finder               2
+Name: count, dtype: int64
+
+Total Categories: 13
+
+=== Broad Access Analysis ===
+broad_access
+yes    33
+no     12
+Name: count, dtype: int64
+
+=== Broad Access Percentages ===
+broad_access
+yes    73.33
+no     26.67
+Name: proportion, dtype: float64
+
+=== Permission Justification Analysis ===
+justified
+justified       32
+questionable    11
+unjustified      2
+Name: count, dtype: int64
+
+=== Permission Justification Percentages ===
+justified
+justified       71.11
+questionable    24.44
+unjustified      4.44
+Name: proportion, dtype: float64
+
+=== Broad Access by Category ===
+                          total_extensions  broad_access_count  broad_access_percentage
+category                                                                               
+Ad Blocker                               4                   4                    100.0
+Coupon Finder                            2                   2                    100.0
+Password Manager                         4                   4                    100.0
+Screenshot / Web Clipper                 4                   4                    100.0
+Security & Privacy                       5                   5                    100.0
+Site Blocker / Focus                     4                   4                    100.0
+Translator / Language                    2                   2                    100.0
+VPN                                      3                   3                    100.0
+AI Helper                                2                   1                     50.0
+Productivity                             5                   2                     40.0
+Customization & New Tab                  4                   1                     25.0
+Media & Entertainment                    4                   1                     25.0
+Utility                                  2                   0                      0.0
+
+Chart saved successfully!
+Permission justification chart saved successfully!
+
+=== Average Permissions by Category ===
+category
+Security & Privacy          3.40
+Password Manager            3.25
+VPN                         3.00
+Translator / Language       2.50
+Customization & New Tab     2.00
+Media & Entertainment       2.00
+Productivity                1.80
+AI Helper                   1.50
+Ad Blocker                  1.50
+Coupon Finder               1.50
+Screenshot / Web Clipper    1.50
+Site Blocker / Focus        1.50
+Utility                     1.00
+
+=== Overall Average Permissions ===
+2.11
+Average permissions chart saved successfully!
+
+=== Permission Types Analysis ===
+notifications        15
+manage_extensions    10
+history_access        7
+privacy_settings      6
+native_messaging      3
+downloads             2
+location              1
+screen_capture        1
+clipboard             1
+Permission types chart saved successfully!
+
+=== Firefox Availability Analysis ===
+firefox_available
+yes    23
+no     22
+
+=== Firefox Availability Percentages ===
+firefox_available
+yes    51.11
+no     48.89
+Firefox availability chart saved successfully!
+
+All CSV files exported successfully!
+
+=== Data Validation ===
+Duplicate Extension Names: 0
+Missing Extension Names: 0
+Invalid Broad Access Values: set()
+Invalid Justification Values: set()
+Extensions Requiring Review: 0
+
+=== Extensions Requiring Review ===
+Empty DataFrame
+Columns: [name, category, notes]
+Index: []
+
+=== Ownership Change Analysis ===
+ownership_change
+no         27
+unknown    18
+
+=== Ownership Change Percentages ===
+ownership_change
+no         60.0
+unknown    40.0
+Ownership change chart and CSV saved successfully!

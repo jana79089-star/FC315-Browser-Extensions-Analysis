@@ -1,0 +1,17 @@
+
+# Python cache
+__pycache__/
+*.pyc
+
+# macOS files
+.DS_Store
+
+# Excel temporary files
+~$*
+
+# Python virtual environments
+.venv/
+venv/
+
+# Editor settings
+.vscode/
